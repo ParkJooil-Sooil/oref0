@@ -35,8 +35,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "f011f7db-e2d2-4036-a743-0950b7a3f24d",
             "zIndex": -1,
+            "id": "f011f7db-e2d2-4036-a743-0950b7a3f24d",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Trust Boundary",
@@ -903,8 +903,8 @@
                 "text": "의사 대시보드"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1001,12 +1001,47 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "58c04df5-61ba-49c5-af20-bdf0851d8b7f",
+                  "title": "http 네트워크 에서 JWT 정보 탈취 ",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "1. 만료되기 전의 의사 JWT 탈취를 통한 \n2. 분석완료된 MRI 정보가 대량으로 외부로 탈취 \n3. 병원시스탬내 MRI 데이터의 알수 없는 변조 위협 증가 \n4. AV-L\n",
+                  "mitigation": "CR4.3  - JWT 내부의 데이터도 암호화 메커니즘을 사용해야 한다 .",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": ""
+                },
+                {
+                  "id": "523c8151-a88b-4918-a21a-c7ff10c08869",
+                  "title": "알려진 API 이름을 통한 무차별 인증 공격 ",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Spoofing",
+                  "description": "1)https://aaaa.com/admin/login 같은 쉽게 유추 할 수 있는 API 에 비빌 번호 규칙 및 접근 가능 IP 화이트 리스트가 적용되지 않아 \n외부 사용자가 무차별 적으로 관리자 정보를 대입 탈취하여 인증에 성공하면 데이터 탈취 .\n2) 파국적 : 관리자 권한 탈취로 병원 데이터및 핵심의료 서비스 가 중단 , 데이터 탈취 및 변조 위협에 대한 신뢰성 저하  , 관리자 접근 불가로 환자 치료및 의료데이터 접근 불가 , 레벨5 크리티컬 \n3) AV-A 같은 네트워크 내에서만 공격가능 \n    PR-H 시스템 관리자 권한 탈취 \n    S-C 다른 컴포넌트 공격가능 \n\n    \n",
+                  "mitigation": "화이트 리스트 또는 VPN 등의 방법을 사용하여 내부 사용자만 접근 가능하도록 정책정 프로세스 설립",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 2,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 2,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -1248,6 +1283,10 @@
               "port": "bf54028c-aa44-4c17-9db4-4108c5ebd4e7"
             },
             "vertices": [
+              {
+                "x": 750,
+                "y": 610
+              },
               {
                 "x": 810,
                 "y": 590
@@ -1676,6 +1715,6 @@
     ],
     "diagramTop": 2,
     "reviewer": "jipark",
-    "threatTop": 0
+    "threatTop": 3
   }
 }

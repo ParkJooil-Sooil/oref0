@@ -21,6 +21,34 @@
         "cells": [
           {
             "position": {
+              "x": 300,
+              "y": 50
+            },
+            "size": {
+              "width": 128,
+              "height": 60
+            },
+            "attrs": {
+              "label": {
+                "text": "Trust Boundary"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "f011f7db-e2d2-4036-a743-0950b7a3f24d",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            }
+          },
+          {
+            "position": {
               "x": 550,
               "y": 160
             },
@@ -1246,53 +1274,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Data Flow"
-            ],
-            "id": "2b32c281-5cf8-498c-af50-bbd0315d54c1",
-            "source": {
-              "cell": "12a3579e-b2ec-4fea-a115-f5eb481803e1",
-              "port": "5c455dc0-61db-4902-8be1-94695eeac4d1"
-            },
-            "target": {
-              "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
-              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "MRI 데이터 ",
               "description": "",
               "outOfScope": false,
@@ -1524,6 +1505,53 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "환자 데이터 ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "환자 데이터 "
+            ],
+            "id": "518196cc-fd7d-44ef-8cc1-4b3a87ce3dfc",
+            "source": {
+              "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
+              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
+            },
+            "target": {
+              "cell": "12a3579e-b2ec-4fea-a115-f5eb481803e1",
+              "port": "5c455dc0-61db-4902-8be1-94695eeac4d1"
+            },
+            "vertices": []
+          },
+          {
             "position": {
               "x": 1443,
               "y": 613
@@ -1544,6 +1572,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -1627,7 +1656,6 @@
               ]
             },
             "id": "edb7b5d3-d667-4ed3-81da-da973b104a83",
-            "zIndex": 11,
             "data": {
               "type": "tm.Process",
               "name": "MRI QUEEUE",

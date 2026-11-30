@@ -21,70 +21,6 @@
         "cells": [
           {
             "position": {
-              "x": 189.99999999999812,
-              "y": 90
-            },
-            "size": {
-              "width": 560,
-              "height": 240
-            },
-            "attrs": {
-              "label": {
-                "text": "간호사"
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "id": "322f87c1-0b53-4570-b78b-77928ef9b34e",
-            "zIndex": -1,
-            "data": {
-              "type": "tm.BoundaryBox",
-              "name": "간호사",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [
-                "f7abdcf2-81e0-45c9-bede-cac549c97036"
-              ],
-              "containedElements": [
-                "30e425f1-7041-41ea-8960-47d66ac7db0b",
-                "35def6e3-47fa-4263-8399-e39ded80a3f4"
-              ]
-            }
-          },
-          {
-            "position": {
-              "x": 189.99999999999812,
-              "y": 400
-            },
-            "size": {
-              "width": 560,
-              "height": 240
-            },
-            "attrs": {
-              "label": {
-                "text": "의사 "
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "id": "36a1a0e9-2bf3-479c-ba3f-0b4a37fd0480",
-            "zIndex": -1,
-            "data": {
-              "type": "tm.BoundaryBox",
-              "name": "의사 ",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": [
-                "a78c9f8b-c080-47b9-87a4-552cdd607a7b",
-                "dcd8b304-0dc1-4765-a5cf-be89c747a92d"
-              ]
-            }
-          },
-          {
-            "position": {
               "x": 550,
               "y": 160
             },
@@ -104,6 +40,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -187,7 +124,6 @@
               ]
             },
             "id": "30e425f1-7041-41ea-8960-47d66ac7db0b",
-            "zIndex": 1,
             "data": {
               "type": "tm.Process",
               "name": "간호사 대시보드 ",
@@ -224,6 +160,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -307,7 +244,6 @@
               ]
             },
             "id": "35def6e3-47fa-4263-8399-e39ded80a3f4",
-            "zIndex": 3,
             "data": {
               "type": "tm.Actor",
               "name": "간호사",
@@ -322,7 +258,7 @@
           },
           {
             "position": {
-              "x": 1223,
+              "x": 1453,
               "y": 210
             },
             "size": {
@@ -344,6 +280,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 4,
             "ports": {
               "groups": {
                 "top": {
@@ -427,7 +364,6 @@
               ]
             },
             "id": "12a3579e-b2ec-4fea-a115-f5eb481803e1",
-            "zIndex": 4,
             "data": {
               "type": "tm.Store",
               "name": "환자 데이터 ",
@@ -446,7 +382,7 @@
           },
           {
             "position": {
-              "x": 1223,
+              "x": 1453,
               "y": 350
             },
             "size": {
@@ -468,6 +404,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 5,
             "ports": {
               "groups": {
                 "top": {
@@ -551,7 +488,6 @@
               ]
             },
             "id": "d4844314-f0ca-4817-9d93-167ea9179371",
-            "zIndex": 5,
             "data": {
               "type": "tm.Store",
               "name": "MRI 데이터 ",
@@ -570,8 +506,8 @@
           },
           {
             "position": {
-              "x": 1228,
-              "y": 460
+              "x": 1458,
+              "y": 475
             },
             "size": {
               "width": 110,
@@ -589,6 +525,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 6,
             "ports": {
               "groups": {
                 "top": {
@@ -672,7 +609,6 @@
               ]
             },
             "id": "fdab3559-e26b-4bd3-90a4-34074bdfc642",
-            "zIndex": 6,
             "data": {
               "type": "tm.Process",
               "name": "MRI AI",
@@ -709,6 +645,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 7,
             "ports": {
               "groups": {
                 "top": {
@@ -792,7 +729,6 @@
               ]
             },
             "id": "a78c9f8b-c080-47b9-87a4-552cdd607a7b",
-            "zIndex": 7,
             "data": {
               "type": "tm.Actor",
               "name": "의사",
@@ -826,6 +762,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 9,
             "ports": {
               "groups": {
                 "top": {
@@ -909,7 +846,6 @@
               ]
             },
             "id": "22446d3a-64c3-45e1-baa7-2e110d8de808",
-            "zIndex": 9,
             "data": {
               "type": "tm.Process",
               "name": "서버",
@@ -927,7 +863,7 @@
           },
           {
             "position": {
-              "x": 540,
+              "x": 525,
               "y": 450
             },
             "size": {
@@ -946,6 +882,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 10,
             "ports": {
               "groups": {
                 "top": {
@@ -1029,7 +966,6 @@
               ]
             },
             "id": "dcd8b304-0dc1-4765-a5cf-be89c747a92d",
-            "zIndex": 10,
             "data": {
               "type": "tm.Process",
               "name": "의사 대시보드",
@@ -1159,6 +1095,157 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
+              "name": "환자 정보 , MRI",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "환자 정보 , MRI"
+            ],
+            "id": "643d2e23-2bf4-49d1-8889-74aecfaa1edd",
+            "source": {
+              "cell": "30e425f1-7041-41ea-8960-47d66ac7db0b",
+              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
+            },
+            "target": {
+              "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
+              "port": "c894b388-4c7c-4354-be9a-352aafe39a0d"
+            },
+            "vertices": [
+              {
+                "x": 810,
+                "y": 260
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "환자 정보 , MRI , MRI 분석데이터 ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "환자 정보 , MRI , MRI 분석데이터 "
+            ],
+            "id": "12dd1441-28b7-41bd-bee5-ef069e5b18e9",
+            "source": {
+              "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
+              "port": "bf54028c-aa44-4c17-9db4-4108c5ebd4e7"
+            },
+            "target": {
+              "cell": "dcd8b304-0dc1-4765-a5cf-be89c747a92d",
+              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MRI 분석 요청",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "MRI 분석 요청"
+            ],
+            "id": "2ef27a5a-0b9e-4907-8937-c43a552ad5f9",
+            "source": {
+              "cell": "dcd8b304-0dc1-4765-a5cf-be89c747a92d",
+              "port": "bf54028c-aa44-4c17-9db4-4108c5ebd4e7"
+            },
+            "target": {
+              "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
+              "port": "bf54028c-aa44-4c17-9db4-4108c5ebd4e7"
+            },
+            "vertices": [
+              {
+                "x": 810,
+                "y": 590
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
               "name": "Data Flow",
               "description": "",
               "outOfScope": false,
@@ -1170,32 +1257,391 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": [
-                "322f87c1-0b53-4570-b78b-77928ef9b34e"
-              ]
+              "trustBoundaryIds": []
             },
             "labels": [
               "Data Flow"
             ],
-            "id": "f7abdcf2-81e0-45c9-bede-cac549c97036",
+            "id": "2b32c281-5cf8-498c-af50-bbd0315d54c1",
             "source": {
-              "cell": "30e425f1-7041-41ea-8960-47d66ac7db0b",
-              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
+              "cell": "12a3579e-b2ec-4fea-a115-f5eb481803e1",
+              "port": "5c455dc0-61db-4902-8be1-94695eeac4d1"
             },
             "target": {
               "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
+              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MRI 데이터 ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "MRI 데이터 "
+            ],
+            "id": "11b63983-efb8-4689-9141-df91c34dafdd",
+            "source": {
+              "cell": "d4844314-f0ca-4817-9d93-167ea9179371",
+              "port": "88cb40a0-4a72-450d-9c05-5bcea7a0cec4"
+            },
+            "target": {
+              "cell": "fdab3559-e26b-4bd3-90a4-34074bdfc642",
               "port": "c894b388-4c7c-4354-be9a-352aafe39a0d"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MRI 분석 데이터 ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "MRI 분석 데이터 "
+            ],
+            "id": "53c058a7-82cc-477e-9b1a-400e45ff4dff",
+            "source": {
+              "cell": "fdab3559-e26b-4bd3-90a4-34074bdfc642",
+              "port": "bf68fa1e-21fa-4511-a9f7-9a304aaf07c1"
+            },
+            "target": {
+              "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
+              "port": "bf54028c-aa44-4c17-9db4-4108c5ebd4e7"
             },
             "vertices": [
               {
-                "x": 850,
-                "y": 210
-              },
-              {
-                "x": 900,
-                "y": 230
+                "x": 1260,
+                "y": 640
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MRI 분석 요청",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "MRI 분석 요청"
+            ],
+            "id": "e93afc62-9f69-4b3a-80e1-2893c45a8d42",
+            "source": {
+              "cell": "22446d3a-64c3-45e1-baa7-2e110d8de808",
+              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
+            },
+            "target": {
+              "cell": "fdab3559-e26b-4bd3-90a4-34074bdfc642",
+              "port": "bf68fa1e-21fa-4511-a9f7-9a304aaf07c1"
+            },
+            "vertices": [
+              {
+                "x": 1350,
+                "y": 430
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "분석 요청",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "분석 요청"
+            ],
+            "id": "ea60d7b3-bb55-45d4-8382-82b4d8d0e76c",
+            "source": {
+              "cell": "fdab3559-e26b-4bd3-90a4-34074bdfc642",
+              "port": "bf54028c-aa44-4c17-9db4-4108c5ebd4e7"
+            },
+            "target": {
+              "cell": "edb7b5d3-d667-4ed3-81da-da973b104a83",
+              "port": "b936c33d-7c13-4a56-90b0-2f647c67543f"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "MRI 분석 완료 데이터 .",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "MRI 분석 완료 데이터 ."
+            ],
+            "id": "f35f29d1-bb81-4e4c-a1cc-82d862181ce4",
+            "source": {
+              "cell": "edb7b5d3-d667-4ed3-81da-da973b104a83",
+              "port": "0561c8ee-f864-4694-a4b3-41ca20d632f9"
+            },
+            "target": {
+              "cell": "fdab3559-e26b-4bd3-90a4-34074bdfc642",
+              "port": "c060a9c1-deb7-4528-89b9-a497385c7dbd"
+            },
+            "vertices": [
+              {
+                "x": 1630,
+                "y": 590
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 1443,
+              "y": 613
+            },
+            "size": {
+              "width": 140,
+              "height": 120
+            },
+            "attrs": {
+              "text": {
+                "text": "MRI QUEEUE"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "b936c33d-7c13-4a56-90b0-2f647c67543f"
+                },
+                {
+                  "group": "right",
+                  "id": "0561c8ee-f864-4694-a4b3-41ca20d632f9"
+                },
+                {
+                  "group": "bottom",
+                  "id": "a5703645-88a2-4beb-a4bc-979cd723bcea"
+                },
+                {
+                  "group": "left",
+                  "id": "74e567ab-69ac-44fc-a382-9400d7c95100"
+                }
+              ]
+            },
+            "id": "edb7b5d3-d667-4ed3-81da-da973b104a83",
+            "zIndex": 11,
+            "data": {
+              "type": "tm.Process",
+              "name": "MRI QUEEUE",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
           }
         ]
       }
